@@ -11,7 +11,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #d8e8e3;
+    background: #000000;
     color: #222;
 }
 
@@ -42,7 +42,7 @@ body {
     position: absolute;
     bottom: 25px;
     left: 25px;
-    color: white;
+    color: rgb(0, 0, 0);
 }
 
 /* Adds spacing around the page content */
