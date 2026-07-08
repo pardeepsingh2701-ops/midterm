@@ -1,0 +1,110 @@
+/* I found this CSS reset online while reading about website layouts.
+   It removes the browser's default spacing so every browser starts the same. */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Basic styling for the whole page */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #d8e8e3;
+    color: #222;
+}
+
+/* This wrapper keeps my website centered */
+
+.wrapper {
+    width: 900px;
+    margin: auto;
+    background: white;
+}
+
+/* I made the header relative so I could place the title on top of the image */
+
+.site-header {
+    position: relative;
+}
+
+/* Makes the image fill the width of the header */
+
+.site-header img {
+    width: 100%;
+    display: block;
+}
+
+/* Absolute positioning lets me move the heading over the picture */
+
+.site-header h1 {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    color: white;
+}
+
+/* Adds spacing around the page content */
+
+main {
+    padding: 20px;
+}
+
+/* This floats the image left so the paragraph wraps around it.
+   I learned about float while reviewing text wrapping examples. */
+
+.article-image {
+    float: left;
+    width: 250px;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+/* Gives paragraphs more space between lines so they're easier to read */
+
+p {
+    line-height: 1.6;
+}
+
+/* Clears the float so the next section starts below the image */
+
+.facts {
+    clear: both;
+    margin-top: 30px;
+}
+
+/* Small indentation for the bullet list */
+
+.facts ul {
+    margin-left: 20px;
+}
+
+/* Makes each label appear above its input */
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+/* Gives all text boxes the same size */
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+}
+
+/* Makes the message box taller than a normal input */
+
+textarea {
+    height: 120px;
+}
+
+/* Simple button styling */
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    cursor: pointer;
+}

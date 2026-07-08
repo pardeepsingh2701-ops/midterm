@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- This tells the browser to use UTF-8 so special characters display correctly -->
+    <meta charset="UTF-8">
+
+    <!-- Makes the page resize properly on phones and tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Favourite Animal</title>
+
+    <!-- Linking my external CSS file so all the styling stays separate from the HTML -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- This wrapper keeps everything centered instead of stretching across the whole screen -->
+    <div class="wrapper">
+
+        <!-- I used an image tag here because the assignment says the header must use an image -->
+        <header class="site-header">
+
+            <!-- Header image -->
+            <img src="images/header.jpg.jpg" alt="Mountain landscape">
+
+            <!-- The title will be placed on top of the image using CSS -->
+            <h1>My Favourite Animal</h1>
+
+        </header>
+
+        <main>
+
+            <!-- Main article about the animal -->
+            <article>
+
+                <h2>About the Animal</h2>
+
+                <!-- This image will float to the left so the text wraps around it -->
+                <img class="article-image"
+                    src="images/article.jpg.jpg"
+                    alt="Animal">
+
+                <!-- Information about the animal -->
+                <p>
+                    Animals are an important part of nature...
+                </p>
+
+                <p>
+                    Learning about wildlife helps us understand...
+                </p>
+
+            </article>
+
+            <!-- I used an unordered list because these facts don't need to be numbered -->
+            <section class="facts">
+
+                <h2>Interesting Facts</h2>
+
+                <ul>
+                    <li>Fact one.</li>
+                    <li>Fact two.</li>
+                    <li>Fact three.</li>
+                    <li>Fact four.</li>
+                </ul>
+
+            </section>
+
+            <!-- Contact form -->
+            <section class="contact">
+
+                <h2>Contact Us</h2>
+
+                <form>
+
+                    <!-- The "for" attribute connects the label with the input -->
+                    <label for="fullname">Full Name</label>
+                    <input type="text"
+                           id="fullname"
+                           name="fullname">
+
+                    <label for="email">Email</label>
+                    <input type="email"
+                           id="email"
+                           name="email">
+
+                    <label for="message">Message</label>
+                    <textarea
+                        id="message"
+                        name="message"></textarea>
+
+                    <button type="submit">Send</button>
+
+                </form>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
